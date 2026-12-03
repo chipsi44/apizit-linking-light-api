@@ -4,7 +4,7 @@ SLOW_RESPONSE_SECONDS = 80
 
 
 def health() -> dict[str, str]:
-    return {"status": "ok"}
+    raise RuntimeError("Intentional isolated APIZIT TEST QA health failure")
 
 
 def info() -> dict[str, str]:
