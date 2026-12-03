@@ -1,0 +1,2 @@
+APIZIT TEST QA fixture 2026-12-03
+Automatic direct release 1
